@@ -1,0 +1,33 @@
+{
+  "n_rows": 6000,
+  "n_missing_values": 0,
+  "n_duplicate_texts": 816,
+  "category_distribution_pct": {
+    "technical": 30.33,
+    "billing": 22.27,
+    "complaint": 18.02,
+    "account": 15.67,
+    "feature_request": 13.72
+  },
+  "urgency_distribution_pct": {
+    "low": 19.6,
+    "medium": 29.62,
+    "high": 33.02,
+    "critical": 17.77
+  },
+  "avg_sentiment_by_category": {
+    "complaint": -0.785,
+    "billing": -0.435,
+    "technical": -0.361,
+    "account": -0.193,
+    "feature_request": 0.149
+  },
+  "critical_urgency_rate_by_category_pct": {
+    "complaint": 35.99,
+    "technical": 20.05,
+    "billing": 15.87,
+    "account": 9.15,
+    "feature_request": 1.7
+  },
+  "avg_char_length": 119.8
+}

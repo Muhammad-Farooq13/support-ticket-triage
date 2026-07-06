@@ -1,0 +1,18 @@
+data:
+  n_tickets: 6000
+  random_seed: 42
+  raw_path: data/raw/tickets.csv
+  processed_path: data/processed/features.parquet
+
+training:
+  test_size: 0.20
+  mlflow_tracking_uri: sqlite:///mlruns.db
+  experiment_name: support-ticket-triage
+
+vectorizer:
+  max_features: 3000
+  ngram_range: [1, 2]
+  min_df: 2
+
+app:
+  port: 7860
